@@ -4,6 +4,8 @@
 
 A Kanban board with real-time collaboration. When a user moves, creates, or edits a card, every other user viewing the same board will see the update instantly via SignalR, with no page refresh required.
 
+![Two browser windows showing a card created, moved and assigned in one window appearing live in the other](docs/demo.gif)
+
 > **Project status: feature-complete MVP.** Boards, columns and cards with categories and assignees, board members with roles, and live collaboration over SignalR all work end to end. The domain logic has unit tests and CI runs on every push. See [Known limitations](#known-limitations) and the [Roadmap](#roadmap) for what is missing.
 
 ## Why this project
